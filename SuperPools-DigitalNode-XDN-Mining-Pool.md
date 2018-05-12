@@ -1,3 +1,3 @@
-Welcome to the cryptonote-universal-pool wiki!
+uperPools DigitalNode XDN Mining Pool
 
 http://xdn.superpools.online/
