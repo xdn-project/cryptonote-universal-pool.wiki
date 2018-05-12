@@ -1,4 +1,4 @@
-SuperPools.Online DigitalNode XDN Mining Pool
+SuperPools.Online DigitalNote XDN Mining Pool
 
 http://xdn.superpools.online/
 
